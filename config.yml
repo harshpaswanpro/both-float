@@ -1,0 +1,15 @@
+# Everything here is made up. I had no company data.
+batches: 40             # jumbo bags of HDPE flakes a day
+bag: 600                # kg in one bag
+lots: 8                 # granule lots a day, five bags each
+limit: 5.0              # most PP the buyer accepts in a lot, percent
+suppliers: 14
+usual: [4.4, 0.45]      # median PP percent of a supplier, and spread between suppliers
+batch_spread: 0.45      # how much bags from one supplier differ
+# three quick readings on a handful of flakes: infrared, melt flow, coloured cap pieces counted
+noise: [0.9, 1.3, 1.6]  # in percent PP
+margin: 0.35            # plan each lot this far below the limit
+sort_bags: 5            # bags a day that people can sort by hand
+sort_removes: 0.7       # share of the cap pieces they take out
+learn_bags: 300         # bags with a laboratory result, used for learning
+days: 200
