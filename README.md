@@ -4,7 +4,12 @@ HDPE bottles often have a cap made of another plastic, PP. A wash tank separates
 
 **[Open the plant](https://harshpaswanpro.github.io/both-float/)**
 
-![A recycling yard with bags of flakes, a wash tank, an extruder and eight silos of granules.](assets/plant.png)
+![A bright brick mill with hanging sacks of plastic flakes above a wash tank](assets/mill.jpg)
+
+**Mix two lots yourself.** Ten sacks hang above the wash tank, each with a quick test result that may be a little wrong. Choose five for the first lot, clean one sack by hand, then see what the laboratory finds. After that, compare four ways to group 40 sacks a day.
+
+![Choosing sacks for two lots](assets/play.jpg)
+![Eight silos of recycled plastic, one of them over the limit](assets/compare.jpg)
 
 ## What it found
 
