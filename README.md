@@ -1,5 +1,7 @@
 # Both float
 
+> **How do you save recycled plastic that has the wrong caps in it?** Testing, mixing and hand-picking only five sacks lifts good lots from 56% to 96%.
+
 HDPE bottles often have a cap made of another plastic, PP. A wash tank separates plastics by letting some sink, but both of these float. The cap pieces stay in, end up in the recycled granules and weaken them. This project simulates one plant and four ways to group incoming bags, so that more granule lots stay within the buyer's limit.
 
 **[Open the plant](https://harshpaswanpro.github.io/both-float/)**
