@@ -50,3 +50,5 @@ Every supplier, bag, reading and limit is made up (`config.yml`). I had no plant
 That PP contamination is common in recycled polyethylene and changes its mechanical properties is shown, for example, in [this 2021 study](https://doi.org/10.3390/polym13162618).
 
 A practice project by Harsh Paswan. Not connected to any company.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
